@@ -1,1 +1,1 @@
-# Truco.
+# truco
